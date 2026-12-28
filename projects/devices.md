@@ -5,6 +5,9 @@
 Most of the code here is private, so I describe what each one does. Names are general and leave out the client.
 
 <a id="solar-cleaning"></a>
+
+<br>
+
 <img src="../assets/p/solar-cleaning.svg" alt="Solar panel cleaning model. Decides when washing pays off. In progress." width="100%">
 
 - Compares expected power with real output
@@ -19,9 +22,10 @@ Most of the code here is private, so I describe what each one does. Names are ge
 
 Python · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Solar%20panel%20cleaning%20model)
 
+<a id="building-concept"></a>
+
 <br>
 
-<a id="building-concept"></a>
 <img src="../assets/p/building-concept.svg" alt="Building concept study. From site data to a narrated film. Concept." width="100%">
 
 - Reads the plot from map data
@@ -36,9 +40,10 @@ Python · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%2
 
 Python, Blender · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Building%20concept%20study)
 
+<a id="sensor-node"></a>
+
 <br>
 
-<a id="sensor-node"></a>
 <img src="../assets/p/sensor-node.svg" alt="Wi-Fi sensor node. Temperature and light, live online. Open code." width="100%">
 
 - Own circuit board design
@@ -52,9 +57,10 @@ Python, Blender · [Ask about this project](mailto:h.sawalma@gmail.com?subject=A
 
 C, MSP430, ESP8266 · [See the code](https://github.com/hammamsawalma/MSP430WIFI)
 
+<a id="web-robot"></a>
+
 <br>
 
-<a id="web-robot"></a>
 <img src="../assets/p/web-robot.svg" alt="Web-controlled robot. Drive it from a web page. Open code." width="100%">
 
 - Four motors with speed control
@@ -68,9 +74,10 @@ C, MSP430, ESP8266 · [See the code](https://github.com/hammamsawalma/MSP430WIFI
 
 Raspberry Pi, Python, PHP · [See the code](https://github.com/hammamsawalma/WebControledRobot)
 
+<a id="smile-detector"></a>
+
 <br>
 
-<a id="smile-detector"></a>
 <img src="../assets/p/smile-detector.svg" alt="Smile detector. Reads the corners of the mouth. Open code." width="100%">
 
 - Finds the lip corners in a photo
@@ -84,9 +91,10 @@ Raspberry Pi, Python, PHP · [See the code](https://github.com/hammamsawalma/Web
 
 MATLAB · [See the code](https://github.com/hammamsawalma/Smile-Recognition-System-based-on-Lip-Corners-Identification)
 
+<a id="mail-system"></a>
+
 <br>
 
-<a id="mail-system"></a>
 <img src="../assets/p/mail-system.svg" alt="Mail system from scratch. A mail server and app with its own protocol. Built." width="100%">
 
 - One thread serves many users
@@ -100,8 +108,6 @@ MATLAB · [See the code](https://github.com/hammamsawalma/Smile-Recognition-Syst
 </div>
 
 Java · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Mail%20system%20from%20scratch)
-
-<br>
 
 <a href="mailto:h.sawalma@gmail.com?subject=About%3A%20Devices%20and%20sensors"><img src="../assets/contact.svg" alt="See one you need? Write to me and name the project." width="100%"></a>
 

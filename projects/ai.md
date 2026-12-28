@@ -5,6 +5,9 @@
 The code for these projects is private, so I describe what each one does. Names are general and leave out the client.
 
 <a id="meeting-recorder"></a>
+
+<br>
+
 <img src="../assets/p/meeting-recorder.svg" alt="Arabic meeting recorder. Records, writes and sums up your meetings. Working." width="100%">
 
 - Notices when a meeting starts, with no bot joining
@@ -19,9 +22,10 @@ The code for these projects is private, so I describe what each one does. Names 
 
 Swift, Python, Claude, Gemini · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Arabic%20meeting%20recorder)
 
+<a id="whatsapp-assistant"></a>
+
 <br>
 
-<a id="whatsapp-assistant"></a>
 <img src="../assets/p/whatsapp-assistant.svg" alt="WhatsApp assistant. Voice notes in, finished work out. Prototype." width="100%">
 
 - Understands voice and text in Arabic and English
@@ -36,9 +40,10 @@ Swift, Python, Claude, Gemini · [Ask about this project](mailto:h.sawalma@gmail
 
 Node.js, GPT-4o, Whisper · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20WhatsApp%20assistant)
 
+<a id="second-brain"></a>
+
 <br>
 
-<a id="second-brain"></a>
 <img src="../assets/p/second-brain.svg" alt="ADHD second brain. Catches a thought before it is gone. Built." width="100%">
 
 - One inbox for anything on your mind
@@ -52,8 +57,6 @@ Node.js, GPT-4o, Whisper · [Ask about this project](mailto:h.sawalma@gmail.com?
 </div>
 
 Next.js, PostgreSQL, Claude · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20ADHD%20second%20brain)
-
-<br>
 
 <a href="mailto:h.sawalma@gmail.com?subject=About%3A%20Arabic%20AI%20tools"><img src="../assets/contact.svg" alt="See one you need? Write to me and name the project." width="100%"></a>
 

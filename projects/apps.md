@@ -5,6 +5,9 @@
 Most of the code here is private, so I describe what each one does. Names are general and leave out the client.
 
 <a id="green-marketplace"></a>
+
+<br>
+
 <img src="../assets/p/green-marketplace.svg" alt="Green marketplace. Many sellers, one trusted cart. Demo." width="100%">
 
 - Seller checks and a verified badge
@@ -19,9 +22,10 @@ Most of the code here is private, so I describe what each one does. Names are ge
 
 Next.js, PostgreSQL · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Green%20marketplace)
 
+<a id="quran-centre"></a>
+
 <br>
 
-<a id="quran-centre"></a>
 <img src="../assets/p/quran-centre.svg" alt="Quran centre manager. For teachers, students and admins. Built." width="100%">
 
 - Memorisation and recitation log
@@ -36,9 +40,10 @@ Next.js, PostgreSQL · [Ask about this project](mailto:h.sawalma@gmail.com?subje
 
 PHP, MySQL · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Quran%20centre%20manager)
 
+<a id="booking"></a>
+
 <br>
 
-<a id="booking"></a>
 <img src="../assets/p/booking.svg" alt="Appointment booking. Book, remind and reschedule. Built." width="100%">
 
 - Free times for each consultant
@@ -53,9 +58,10 @@ PHP, MySQL · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%
 
 Node.js, SQLite · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Appointment%20booking)
 
+<a id="newspaper"></a>
+
 <br>
 
-<a id="newspaper"></a>
 <img src="../assets/p/newspaper.svg" alt="Arabic newspaper. A full news site, ready for a newsroom. Demo." width="100%">
 
 - Sections, authors, archive and search
@@ -70,9 +76,10 @@ Node.js, SQLite · [Ask about this project](mailto:h.sawalma@gmail.com?subject=A
 
 Next.js · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Arabic%20newspaper)
 
+<a id="agency-site"></a>
+
 <br>
 
-<a id="agency-site"></a>
 <img src="../assets/p/agency-site.svg" alt="Talent agency site. Every word and photo is editable. Built." width="100%">
 
 - Built to match the design file closely
@@ -87,9 +94,10 @@ Next.js · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%
 
 Next.js, Payload CMS · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Talent%20agency%20site)
 
+<a id="industrial-site"></a>
+
 <br>
 
-<a id="industrial-site"></a>
 <img src="../assets/p/industrial-site.svg" alt="Industrial company site. Product data that buyers can actually use. In progress." width="100%">
 
 - Arabic and English
@@ -104,9 +112,10 @@ Next.js, Payload CMS · [Ask about this project](mailto:h.sawalma@gmail.com?subj
 
 TypeScript, CMS · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Industrial%20company%20site)
 
+<a id="travel-app"></a>
+
 <br>
 
-<a id="travel-app"></a>
 <img src="../assets/p/travel-app.svg" alt="Travel link page. A link page that feels like an app. Built." width="100%">
 
 - Bottom navigation and flight animations
@@ -120,9 +129,10 @@ TypeScript, CMS · [Ask about this project](mailto:h.sawalma@gmail.com?subject=A
 
 React. Built with a partner · [Ask about this project](mailto:h.sawalma@gmail.com?subject=About%3A%20Travel%20link%20page)
 
+<a id="work-hours"></a>
+
 <br>
 
-<a id="work-hours"></a>
 <img src="../assets/p/work-hours.svg" alt="Work-hours tracker. Hours, overtime and monthly report. Open code." width="100%">
 
 - Daily entry and calendar
@@ -136,8 +146,6 @@ React. Built with a partner · [Ask about this project](mailto:h.sawalma@gmail.c
 </div>
 
 React, PWA · [See the code](https://github.com/hammamsawalma/khattab-mesai)
-
-<br>
 
 <a href="mailto:h.sawalma@gmail.com?subject=About%3A%20Arabic%20%2B%20English%20apps"><img src="../assets/contact.svg" alt="See one you need? Write to me and name the project." width="100%"></a>
 
